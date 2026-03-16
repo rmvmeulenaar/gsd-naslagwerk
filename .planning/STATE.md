@@ -88,6 +88,9 @@ Recent decisions affecting current work:
 - [Phase 02 P04]: validate-phase is Nyquist-compliance audit na executie, niet pre-executie test-validatie
 - [Phase 02 P04]: /gsd:debug als alternatief voor /gsd:diagnose-issues — beide bestaan met verschillende use cases
 - [Phase 02 P04]: Escalatiedrempel van 3 pogingen consistent met CLAUDE.md faal-escalatie regel
+- [Phase 02 P06]: CLAUDE.md gates zijn instructies aan Claude geformuleerd als STOP als/VERIFIEER/MARKEER — nooit als jij-instructies aan de gebruiker
+- [Phase 02 P06]: Gate 2 verbiedt expliciet trainingsdata als primaire bron voor wetenschappelijke claims
+- [Phase 02 P06]: Model-profiel tabel gebouwd uit core.cjs broncode MODEL_PROFILES (quality=opus voor executor, niet sonnet zoals in commando-referentie stond)
 
 ### Pending Todos
 
@@ -101,5 +104,5 @@ Recent decisions affecting current work:
 ## Session Continuity
 
 Last session: 2026-03-16
-Stopped at: Completed 02-04-PLAN.md — debug-scenario (SW-03), TDD-patronen (SW-04), vastgelopen-fase recept (REC-02) geschreven
+Stopped at: Completed 02-06-PLAN.md — wetenschappelijk-onderzoek.md (NSW-06), recepten: wetenschappelijk-paper (REC-05), scope-change (REC-03), model-profiel (REC-07)
 Resume file: None

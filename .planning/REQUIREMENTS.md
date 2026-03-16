@@ -49,11 +49,11 @@
 
 - [x] **NSW-01**: Principe uitgelegd: GSD is output-agnostisch, code → proza, tests → peer review, deploy → publicatie
 - [x] **NSW-02**: Boek schrijven: van outline naar manuscript via GSD milestones, volledig uitgewerkt scenario
-- [ ] **NSW-03**: Contentstrategie: redactionele kalender, tone of voice, distributie via GSD fasen
-- [ ] **NSW-04**: Businessplan/investeerdersdeck: structuur, data-onderbouwing, iteratie via GSD
-- [ ] **NSW-05**: Juridische documentatie/rapportages: structuur, nauwkeurigheid, bronverificatie
+- [x] **NSW-03**: Contentstrategie: redactionele kalender, tone of voice, distributie via GSD fasen
+- [x] **NSW-04**: Businessplan/investeerdersdeck: structuur, data-onderbouwing, iteratie via GSD
+- [x] **NSW-05**: Juridische documentatie/rapportages: structuur, nauwkeurigheid, bronverificatie
 - [ ] **NSW-06**: Wetenschappelijk onderzoek: hypothese → experiment → data → analyse → paper, met drie harde gates (data-integriteit, referentie-verificatie, conclusie-validatie)
-- [ ] **NSW-07**: Creatieve/strategische output: elk domein waar structuur en kwaliteitscontrole telt
+- [x] **NSW-07**: Creatieve/strategische output: elk domein waar structuur en kwaliteitscontrole telt
 
 ### Recepten
 
@@ -125,11 +125,11 @@
 | SW-05 | Phase 2 | Complete (02-03) |
 | NSW-01 | Phase 2 | Complete (02-02) |
 | NSW-02 | Phase 2 | Complete (02-02) |
-| NSW-03 | Phase 2 | Pending |
-| NSW-04 | Phase 2 | Pending |
-| NSW-05 | Phase 2 | Pending |
+| NSW-03 | Phase 2 | Complete |
+| NSW-04 | Phase 2 | Complete |
+| NSW-05 | Phase 2 | Complete |
 | NSW-06 | Phase 2 | Pending |
-| NSW-07 | Phase 2 | Pending |
+| NSW-07 | Phase 2 | Complete |
 | REC-01 | Phase 2 | Complete (02-01) |
 | REC-02 | Phase 2 | Complete |
 | REC-03 | Phase 2 | Pending |

@@ -2,15 +2,15 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: in_progress
-stopped_at: Completed 02-06-PLAN.md — wetenschappelijk-onderzoek.md (NSW-06), wetenschappelijk-paper.md (REC-05), scope-change.md (REC-03), model-profiel-optimaliseren.md (REC-07) geschreven
-last_updated: "2026-03-16T15:15:00Z"
+status: executing
+stopped_at: Completed 02-05-PLAN.md
+last_updated: "2026-03-16T15:16:25.847Z"
 last_activity: 2026-03-16 — Plan 02-06 complete (NSW-06, REC-05, REC-03, REC-07)
 progress:
   total_phases: 4
-  completed_phases: 1
-  total_plans: 6
-  completed_plans: 6
+  completed_phases: 2
+  total_plans: 11
+  completed_plans: 11
   percent: 50
 ---
 
@@ -56,6 +56,7 @@ Progress: [█████░░░░░] 50%
 | Phase 02 P02 | 3min | 3 tasks | 3 files |
 | Phase 02 P03 | 3min | 3 tasks | 3 files |
 | Phase 02 P04 | 4min | 3 tasks | 3 files |
+| Phase 02-toepassingen-recepten P05 | 45 | 2 tasks | 4 files |
 
 ## Accumulated Context
 
@@ -91,6 +92,8 @@ Recent decisions affecting current work:
 - [Phase 02 P06]: CLAUDE.md gates zijn instructies aan Claude geformuleerd als STOP als/VERIFIEER/MARKEER — nooit als jij-instructies aan de gebruiker
 - [Phase 02 P06]: Gate 2 verbiedt expliciet trainingsdata als primaire bron voor wetenschappelijke claims
 - [Phase 02 P06]: Model-profiel tabel gebouwd uit core.cjs broncode MODEL_PROFILES (quality=opus voor executor, niet sonnet zoals in commando-referentie stond)
+- [Phase 02-toepassingen-recepten]: Alle 4 NSW-walkthroughs boven 1500 woorden gehouden conform locked CONTEXT.md beslissing
+- [Phase 02-toepassingen-recepten]: CLAUDE.md kwaliteitsgate patroon geintroduceerd in businessplan en juridische-documentatie als voorbode op NSW-06
 
 ### Pending Todos
 
@@ -103,6 +106,6 @@ Recent decisions affecting current work:
 
 ## Session Continuity
 
-Last session: 2026-03-16
-Stopped at: Completed 02-06-PLAN.md — wetenschappelijk-onderzoek.md (NSW-06), recepten: wetenschappelijk-paper (REC-05), scope-change (REC-03), model-profiel (REC-07)
+Last session: 2026-03-16T15:16:25.845Z
+Stopped at: Completed 02-05-PLAN.md
 Resume file: None

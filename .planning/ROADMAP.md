@@ -13,7 +13,7 @@ Het naslagwerk wordt opgebouwd van fundament naar distributie. Eerst de architec
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Fundament** - Architectuur en commando-referentie — het technische skelet van het naslagwerk (completed 2026-03-16)
-- [ ] **Phase 2: Toepassingen & Recepten** - Software/niet-software walkthroughs en concrete stap-voor-stap recepten
+- [x] **Phase 2: Toepassingen & Recepten** - Software/niet-software walkthroughs en concrete stap-voor-stap recepten (completed 2026-03-16)
 - [ ] **Phase 3: Geavanceerde Patronen** - Expertkennis over optimalisatie, waves, hooks en recovery
 - [ ] **Phase 4: Distributie** - Wiki-format, boekformat, PDF, Engelse vertaling en changelog
 
@@ -47,7 +47,7 @@ Plans:
   2. Niet-software sectie bevat minimaal drie volledig uitgewerkte scenario's (boek, wetenschappelijk paper, contentstrategie) die GSD's output-agnostische karakter aantonen
   3. Elk recept is uitvoerbaar als losstaande instructie — geen afhankelijkheid van eerder gelezen secties vereist
   4. NSW-06 wetenschappelijk onderzoek bevat de drie harde gates (data-integriteit, referentie-verificatie, conclusie-validatie) als expliciete checkpoints
-**Plans:** 6 plans
+**Plans:** 6/6 plans complete
 
 Plans:
 - [x] 02-01-PLAN.md — Greenfield walkthrough + eerste-project recept (SW-01, REC-01)
@@ -88,6 +88,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Fundament | 5/5 | Complete    | 2026-03-16 |
-| 2. Toepassingen & Recepten | 4/6 | In progress | - |
+| 2. Toepassingen & Recepten | 6/6 | Complete   | 2026-03-16 |
 | 3. Geavanceerde Patronen | 0/TBD | Not started | - |
 | 4. Distributie | 0/TBD | Not started | - |

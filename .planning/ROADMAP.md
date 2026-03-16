@@ -29,13 +29,13 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Architectuursecties (state management, config, model selectie, git, hooks) zijn verifieerbaar correct tegen de broncode
   4. Lezer begrijpt phase numbering systeem en kan zelf integer/decimal/letter-suffix fasen toepassen
   5. Alle architectuur- en commandobeschrijvingen zijn cross-referenced met werkelijke gsd-tools.cjs code snippets
-**Plans:** 3/5 plans executed
+**Plans:** 4/5 plans executed
 
 Plans:
 - [ ] 01-01-PLAN.md — Command flow en gsd-tools.cjs anatomie (ARCH-01, ARCH-02)
 - [ ] 01-02-PLAN.md — State management en config systeem (ARCH-03, ARCH-04)
 - [x] 01-03-PLAN.md — Model selectie, context rot en @file: protocol (ARCH-05, ARCH-06, ARCH-07)
-- [ ] 01-04-PLAN.md — Phase numbering, git integratie en hooks (ARCH-08, ARCH-09, ARCH-10)
+- [x] 01-04-PLAN.md — Phase numbering, git integratie en hooks (ARCH-08, ARCH-09, ARCH-10)
 - [ ] 01-05-PLAN.md — Volledige commando-referentie met categorieen en decision trees (CMD-01..05)
 
 ### Phase 2: Toepassingen & Recepten
@@ -79,7 +79,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Fundament | 3/5 | In Progress|  |
+| 1. Fundament | 4/5 | In Progress|  |
 | 2. Toepassingen & Recepten | 0/TBD | Not started | - |
 | 3. Geavanceerde Patronen | 0/TBD | Not started | - |
 | 4. Distributie | 0/TBD | Not started | - |

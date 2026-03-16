@@ -14,9 +14,9 @@
 - [x] **ARCH-05**: Model selectie matrix: 12 agents × 3 profielen, met override mechanisme
 - [x] **ARCH-06**: Context rot mechanisme uitgelegd: waarom /clear werkt, hoe frisse context windows de kwaliteit verbeteren
 - [x] **ARCH-07**: @file: protocol voor grote payloads uitgelegd
-- [ ] **ARCH-08**: Phase numbering systeem: integer, letter suffix (12A), decimal (12.1), sorting logica
-- [ ] **ARCH-09**: Git integratie: commit wrapper, gitignore check, branch strategieën (none/phase/milestone)
-- [ ] **ARCH-10**: Hooks systeem gedocumenteerd: event-driven automatisering, beschikbare events, configuratie
+- [x] **ARCH-08**: Phase numbering systeem: integer, letter suffix (12A), decimal (12.1), sorting logica
+- [x] **ARCH-09**: Git integratie: commit wrapper, gitignore check, branch strategieën (none/phase/milestone)
+- [x] **ARCH-10**: Hooks systeem gedocumenteerd: event-driven automatisering, beschikbare events, configuratie
 
 ### Commando Referentie
 
@@ -102,9 +102,9 @@
 | ARCH-05 | Phase 1 | Complete |
 | ARCH-06 | Phase 1 | Complete |
 | ARCH-07 | Phase 1 | Complete |
-| ARCH-08 | Phase 1 | Pending |
-| ARCH-09 | Phase 1 | Pending |
-| ARCH-10 | Phase 1 | Pending |
+| ARCH-08 | Phase 1 | Complete |
+| ARCH-09 | Phase 1 | Complete |
+| ARCH-10 | Phase 1 | Complete |
 | CMD-01 | Phase 1 | Pending |
 | CMD-02 | Phase 1 | Pending |
 | CMD-03 | Phase 1 | Pending |

@@ -4,7 +4,7 @@ milestone: v1.0
 milestone_name: milestone
 status: executing
 stopped_at: Completed 01-02-PLAN.md — state-management.md en config-systeem.md geschreven (ARCH-03, ARCH-04)
-last_updated: "2026-03-16T14:11:41.472Z"
+last_updated: "2026-03-16T14:11:48.477Z"
 last_activity: 2026-03-16 — Plan 01-03 complete (ARCH-05, ARCH-06, ARCH-07)
 progress:
   total_phases: 4
@@ -66,6 +66,8 @@ Recent decisions affecting current work:
 - inherit vs opus: concrete reden is organisatie-geblokkeerde opus-versies, niet abstracte "GSD doet dit zo"
 - [Phase 01]: STATE.md frontmatter progress-waarden worden herberekend vanuit disk (PLAN/SUMMARY count), nooit handmatig bijgehouden
 - [Phase 01]: Globale defaults ~/.gsd/defaults.json worden alleen bij aanmaak van nieuw config.json toegepast, niet bij elke loadConfig() aanroep
+- [Phase 01]: init.cjs:26-72 als primaire snippet voor ARCH-01 — toont context bundler het duidelijkst
+- [Phase 01]: resolve-model als voorbeeld handler in ARCH-02 — compact, toont twee-traps lookup volledig
 
 ### Pending Todos
 

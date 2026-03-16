@@ -95,59 +95,59 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| ARCH-01 | TBD | Pending |
-| ARCH-02 | TBD | Pending |
-| ARCH-03 | TBD | Pending |
-| ARCH-04 | TBD | Pending |
-| ARCH-05 | TBD | Pending |
-| ARCH-06 | TBD | Pending |
-| ARCH-07 | TBD | Pending |
-| ARCH-08 | TBD | Pending |
-| ARCH-09 | TBD | Pending |
-| ARCH-10 | TBD | Pending |
-| CMD-01 | TBD | Pending |
-| CMD-02 | TBD | Pending |
-| CMD-03 | TBD | Pending |
-| CMD-04 | TBD | Pending |
-| CMD-05 | TBD | Pending |
-| PAT-01 | TBD | Pending |
-| PAT-02 | TBD | Pending |
-| PAT-03 | TBD | Pending |
-| PAT-04 | TBD | Pending |
-| PAT-05 | TBD | Pending |
-| PAT-06 | TBD | Pending |
-| PAT-07 | TBD | Pending |
-| PAT-08 | TBD | Pending |
-| SW-01 | TBD | Pending |
-| SW-02 | TBD | Pending |
-| SW-03 | TBD | Pending |
-| SW-04 | TBD | Pending |
-| SW-05 | TBD | Pending |
-| NSW-01 | TBD | Pending |
-| NSW-02 | TBD | Pending |
-| NSW-03 | TBD | Pending |
-| NSW-04 | TBD | Pending |
-| NSW-05 | TBD | Pending |
-| NSW-06 | TBD | Pending |
-| NSW-07 | TBD | Pending |
-| REC-01 | TBD | Pending |
-| REC-02 | TBD | Pending |
-| REC-03 | TBD | Pending |
-| REC-04 | TBD | Pending |
-| REC-05 | TBD | Pending |
-| REC-06 | TBD | Pending |
-| REC-07 | TBD | Pending |
-| DIST-01 | TBD | Pending |
-| DIST-02 | TBD | Pending |
-| DIST-03 | TBD | Pending |
-| DIST-04 | TBD | Pending |
-| DIST-05 | TBD | Pending |
+| ARCH-01 | Phase 1 | Pending |
+| ARCH-02 | Phase 1 | Pending |
+| ARCH-03 | Phase 1 | Pending |
+| ARCH-04 | Phase 1 | Pending |
+| ARCH-05 | Phase 1 | Pending |
+| ARCH-06 | Phase 1 | Pending |
+| ARCH-07 | Phase 1 | Pending |
+| ARCH-08 | Phase 1 | Pending |
+| ARCH-09 | Phase 1 | Pending |
+| ARCH-10 | Phase 1 | Pending |
+| CMD-01 | Phase 1 | Pending |
+| CMD-02 | Phase 1 | Pending |
+| CMD-03 | Phase 1 | Pending |
+| CMD-04 | Phase 1 | Pending |
+| CMD-05 | Phase 1 | Pending |
+| PAT-01 | Phase 3 | Pending |
+| PAT-02 | Phase 3 | Pending |
+| PAT-03 | Phase 3 | Pending |
+| PAT-04 | Phase 3 | Pending |
+| PAT-05 | Phase 3 | Pending |
+| PAT-06 | Phase 3 | Pending |
+| PAT-07 | Phase 3 | Pending |
+| PAT-08 | Phase 3 | Pending |
+| SW-01 | Phase 2 | Pending |
+| SW-02 | Phase 2 | Pending |
+| SW-03 | Phase 2 | Pending |
+| SW-04 | Phase 2 | Pending |
+| SW-05 | Phase 2 | Pending |
+| NSW-01 | Phase 2 | Pending |
+| NSW-02 | Phase 2 | Pending |
+| NSW-03 | Phase 2 | Pending |
+| NSW-04 | Phase 2 | Pending |
+| NSW-05 | Phase 2 | Pending |
+| NSW-06 | Phase 2 | Pending |
+| NSW-07 | Phase 2 | Pending |
+| REC-01 | Phase 2 | Pending |
+| REC-02 | Phase 2 | Pending |
+| REC-03 | Phase 2 | Pending |
+| REC-04 | Phase 2 | Pending |
+| REC-05 | Phase 2 | Pending |
+| REC-06 | Phase 2 | Pending |
+| REC-07 | Phase 2 | Pending |
+| DIST-01 | Phase 4 | Pending |
+| DIST-02 | Phase 4 | Pending |
+| DIST-03 | Phase 4 | Pending |
+| DIST-04 | Phase 4 | Pending |
+| DIST-05 | Phase 4 | Pending |
 
 **Coverage:**
 - v1 requirements: 42 total
-- Mapped to phases: 0
-- Unmapped: 42 ⚠️
+- Mapped to phases: 42
+- Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-03-16*
-*Last updated: 2026-03-16 after initial definition*
+*Last updated: 2026-03-16 after roadmap creation*

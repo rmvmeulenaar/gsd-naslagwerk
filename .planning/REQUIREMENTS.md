@@ -41,8 +41,8 @@
 
 - [x] **SW-01**: Greenfield project walkthrough: van /gsd:new-project tot /gsd:complete-milestone
 - [x] **SW-02**: Brownfield walkthrough: /gsd:map-codebase → /gsd:new-milestone → feature toevoegen
-- [ ] **SW-03**: Debug scenario: /gsd:debug met parallelle agents, systematisch oorzaak vinden
-- [ ] **SW-04**: TDD patronen: /gsd:validate-phase voor test-architectuur
+- [x] **SW-03**: Debug scenario: /gsd:debug met parallelle agents, systematisch oorzaak vinden
+- [x] **SW-04**: TDD patronen: /gsd:validate-phase voor test-architectuur
 - [x] **SW-05**: Quick tasks: /gsd:quick voor <30 min werk, met varianten (--discuss, --full)
 
 ### Niet-Software Toepassingen
@@ -58,7 +58,7 @@
 ### Recepten
 
 - [x] **REC-01**: Recept: Eerste project opzetten (stap-voor-stap)
-- [ ] **REC-02**: Recept: Vastgelopen fase diagnosticeren en fixen
+- [x] **REC-02**: Recept: Vastgelopen fase diagnosticeren en fixen
 - [ ] **REC-03**: Recept: Mid-project scope change afhandelen
 - [x] **REC-04**: Recept: Boek schrijven via GSD (volledig uitgewerkt)
 - [ ] **REC-05**: Recept: Wetenschappelijk paper via GSD (met verificatie gates)
@@ -120,8 +120,8 @@
 | PAT-08 | Phase 3 | Pending |
 | SW-01 | Phase 2 | Complete (02-01) |
 | SW-02 | Phase 2 | Complete (02-03) |
-| SW-03 | Phase 2 | Pending |
-| SW-04 | Phase 2 | Pending |
+| SW-03 | Phase 2 | Complete |
+| SW-04 | Phase 2 | Complete |
 | SW-05 | Phase 2 | Complete (02-03) |
 | NSW-01 | Phase 2 | Complete (02-02) |
 | NSW-02 | Phase 2 | Complete (02-02) |
@@ -131,7 +131,7 @@
 | NSW-06 | Phase 2 | Pending |
 | NSW-07 | Phase 2 | Pending |
 | REC-01 | Phase 2 | Complete (02-01) |
-| REC-02 | Phase 2 | Pending |
+| REC-02 | Phase 2 | Complete |
 | REC-03 | Phase 2 | Pending |
 | REC-04 | Phase 2 | Complete (02-02) |
 | REC-05 | Phase 2 | Pending |

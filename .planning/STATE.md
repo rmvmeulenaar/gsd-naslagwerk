@@ -3,15 +3,15 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: in_progress
-stopped_at: Completed 02-04-PLAN.md — debug-scenario (SW-03), TDD-patronen (SW-04), vastgelopen-fase recept (REC-02) geschreven
-last_updated: "2026-03-16T15:11:00Z"
-last_activity: 2026-03-16 — Plan 02-04 complete (SW-03, SW-04, REC-02)
+stopped_at: Completed 02-06-PLAN.md — wetenschappelijk-onderzoek.md (NSW-06), wetenschappelijk-paper.md (REC-05), scope-change.md (REC-03), model-profiel-optimaliseren.md (REC-07) geschreven
+last_updated: "2026-03-16T15:15:00Z"
+last_activity: 2026-03-16 — Plan 02-06 complete (NSW-06, REC-05, REC-03, REC-07)
 progress:
   total_phases: 4
   completed_phases: 1
   total_plans: 6
-  completed_plans: 4
-  percent: 40
+  completed_plans: 6
+  percent: 50
 ---
 
 # Project State
@@ -26,11 +26,11 @@ See: .planning/PROJECT.md (updated 2026-03-16)
 ## Current Position
 
 Phase: 2 of 4 (Toepassingen & Recepten)
-Plan: 4 of 6 complete in current phase
+Plan: 6 of 6 complete in current phase
 Status: In progress
-Last activity: 2026-03-16 — Plan 02-04 complete (SW-03, SW-04, REC-02)
+Last activity: 2026-03-16 — Plan 02-06 complete (NSW-06, REC-05, REC-03, REC-07)
 
-Progress: [████░░░░░░] 40%
+Progress: [█████░░░░░] 50%
 
 ## Performance Metrics
 

@@ -54,8 +54,8 @@ Plans:
 - [x] 02-02-PLAN.md — Output-agnostisch principe + boek walkthrough + boek recept (NSW-01, NSW-02, REC-04)
 - [x] 02-03-PLAN.md — Brownfield walkthrough + quick tasks + codebase-overnemen recept (SW-02, SW-05, REC-06)
 - [x] 02-04-PLAN.md — Debug scenario + TDD patronen + vastgelopen-fase recept (SW-03, SW-04, REC-02)
-- [ ] 02-05-PLAN.md — Contentstrategie, businessplan, juridisch, creatief-strategisch (NSW-03, NSW-04, NSW-05, NSW-07)
-- [ ] 02-06-PLAN.md — Wetenschappelijk onderzoek + gates + resterende recepten (NSW-06, REC-03, REC-05, REC-07)
+- [x] 02-05-PLAN.md — Contentstrategie, businessplan, juridisch, creatief-strategisch (NSW-03, NSW-04, NSW-05, NSW-07)
+- [x] 02-06-PLAN.md — Wetenschappelijk onderzoek + gates + resterende recepten (NSW-06, REC-03, REC-05, REC-07)
 
 ### Phase 3: Geavanceerde Patronen
 **Goal**: Gevorderde gebruikers beheersen optimalisatie, waves, auto-advance, token management, MCP-integratie en recovery patronen
@@ -66,7 +66,13 @@ Plans:
   2. Waves sectie legt parallel vs sequentieel uit met wanneer-keuze criteria en plan indexing voorbeelden
   3. Vastgelopen fase recovery bevat een bruikbaar beslisboom-diagram of stappenplan
   4. Token management sectie bevat kwantificeerbare richtlijnen (niet alleen "gebruik haiku voor bulk")
-**Plans**: TBD
+**Plans:** 4 plans
+
+Plans:
+- [ ] 03-01-PLAN.md — Model selectie optimalisatie + token management (PAT-01, PAT-06)
+- [ ] 03-02-PLAN.md — Waves systeem + auto-advance chains (PAT-02, PAT-07)
+- [ ] 03-03-PLAN.md — Vastgelopen fase recovery + CLAUDE.md als stuurinstrument (PAT-05, PAT-03)
+- [ ] 03-04-PLAN.md — MCP integratie + hooks patronen (PAT-04, PAT-08)
 
 ### Phase 4: Distributie
 **Goal**: Het complete naslagwerk is beschikbaar in wiki-format, doorlopend boekformat, PDF, Engelse vertaling en met changelog
@@ -89,5 +95,5 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 |-------|----------------|--------|-----------|
 | 1. Fundament | 5/5 | Complete    | 2026-03-16 |
 | 2. Toepassingen & Recepten | 6/6 | Complete   | 2026-03-16 |
-| 3. Geavanceerde Patronen | 0/TBD | Not started | - |
+| 3. Geavanceerde Patronen | 0/4 | Planned | - |
 | 4. Distributie | 0/TBD | Not started | - |

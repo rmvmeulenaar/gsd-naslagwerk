@@ -47,8 +47,8 @@
 
 ### Niet-Software Toepassingen
 
-- [ ] **NSW-01**: Principe uitgelegd: GSD is output-agnostisch, code → proza, tests → peer review, deploy → publicatie
-- [ ] **NSW-02**: Boek schrijven: van outline naar manuscript via GSD milestones, volledig uitgewerkt scenario
+- [x] **NSW-01**: Principe uitgelegd: GSD is output-agnostisch, code → proza, tests → peer review, deploy → publicatie
+- [x] **NSW-02**: Boek schrijven: van outline naar manuscript via GSD milestones, volledig uitgewerkt scenario
 - [ ] **NSW-03**: Contentstrategie: redactionele kalender, tone of voice, distributie via GSD fasen
 - [ ] **NSW-04**: Businessplan/investeerdersdeck: structuur, data-onderbouwing, iteratie via GSD
 - [ ] **NSW-05**: Juridische documentatie/rapportages: structuur, nauwkeurigheid, bronverificatie
@@ -60,7 +60,7 @@
 - [x] **REC-01**: Recept: Eerste project opzetten (stap-voor-stap)
 - [ ] **REC-02**: Recept: Vastgelopen fase diagnosticeren en fixen
 - [ ] **REC-03**: Recept: Mid-project scope change afhandelen
-- [ ] **REC-04**: Recept: Boek schrijven via GSD (volledig uitgewerkt)
+- [x] **REC-04**: Recept: Boek schrijven via GSD (volledig uitgewerkt)
 - [ ] **REC-05**: Recept: Wetenschappelijk paper via GSD (met verificatie gates)
 - [ ] **REC-06**: Recept: Bestaande codebase overnemen en uitbreiden
 - [ ] **REC-07**: Recept: Model profiel optimaliseren voor jouw project
@@ -123,8 +123,8 @@
 | SW-03 | Phase 2 | Pending |
 | SW-04 | Phase 2 | Pending |
 | SW-05 | Phase 2 | Pending |
-| NSW-01 | Phase 2 | Pending |
-| NSW-02 | Phase 2 | Pending |
+| NSW-01 | Phase 2 | Complete (02-02) |
+| NSW-02 | Phase 2 | Complete (02-02) |
 | NSW-03 | Phase 2 | Pending |
 | NSW-04 | Phase 2 | Pending |
 | NSW-05 | Phase 2 | Pending |
@@ -133,7 +133,7 @@
 | REC-01 | Phase 2 | Complete (02-01) |
 | REC-02 | Phase 2 | Pending |
 | REC-03 | Phase 2 | Pending |
-| REC-04 | Phase 2 | Pending |
+| REC-04 | Phase 2 | Complete (02-02) |
 | REC-05 | Phase 2 | Pending |
 | REC-06 | Phase 2 | Pending |
 | REC-07 | Phase 2 | Pending |

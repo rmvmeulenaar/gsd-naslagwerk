@@ -141,7 +141,7 @@ if [[ "$INIT" == @file:* ]]; then INIT=$(cat "${INIT#@file:}"); fi
 # Nu bevat $INIT altijd de volledige JSON, ongeacht de grootte
 ```
 
-Dit patroon staat letterlijk in elke GSD-workflow die een init compound command gebruikt. Het is de standaard manier om met grote JSON-payloads om te gaan. Zie [ARCH-07: @file: Protocol](../02-subsystemen/at-file-protocol.md) voor de implementatie in `core.cjs`.
+Dit patroon staat letterlijk in elke GSD-workflow die een init compound command gebruikt. Het is de standaard manier om met grote JSON-payloads om te gaan. Zie [ARCH-07: @file: Protocol](file-protocol.md) voor de implementatie in `core.cjs`.
 
 ---
 
@@ -181,7 +181,7 @@ Er zijn twaalf compound commands, één per GSD-workflow:
 ## Zie ook
 
 - [gsd-tools-anatomie.md](gsd-tools-anatomie.md) — de CLI die alle init compound commands implementeert (stap 3)
-- [../02-subsystemen/state-management.md](../02-subsystemen/state-management.md) — hoe STATE.md wordt bijgewerkt na stap 7
-- [../02-subsystemen/model-selectie.md](../02-subsystemen/model-selectie.md) — hoe `resolveModelInternal()` het juiste model bepaalt per agent-type
-- [../02-subsystemen/at-file-protocol.md](../02-subsystemen/at-file-protocol.md) — het `@file:` mechanisme voor grote init-outputs (stap 3b)
-- [../02-subsystemen/context-rot.md](../02-subsystemen/context-rot.md) — waarom agents een frisse context krijgen en orchestrators lean blijven
+- [state-management.md](state-management.md) — hoe STATE.md wordt bijgewerkt na stap 7
+- [model-selectie.md](model-selectie.md) — hoe `resolveModelInternal()` het juiste model bepaalt per agent-type
+- [file-protocol.md](file-protocol.md) — het `@file:` mechanisme voor grote init-outputs (stap 3b)
+- [context-rot.md](context-rot.md) — waarom agents een frisse context krijgen en orchestrators lean blijven

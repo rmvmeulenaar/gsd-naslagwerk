@@ -252,7 +252,7 @@ Wanneer je `node gsd-tools.cjs resolve-model gsd-planner` aanroept:
 6. `'opus'` wordt omgezet naar `'inherit'`
 7. Output: `"inherit"`
 
-**Waarom `inherit` en niet `opus`?** Claude Code's `"opus"` string verwijst naar een specifieke versie. Met `'inherit'` erft de agent de gebruikers geconfigureerde opus-versie — vermijdt versieconflicten en stille fallbacks naar Sonnet. Zie ook [model-selectie.md](../02-subsystemen/model-selectie.md).
+**Waarom `inherit` en niet `opus`?** Claude Code's `"opus"` string verwijst naar een specifieke versie. Met `'inherit'` erft de agent de gebruikers geconfigureerde opus-versie — vermijdt versieconflicten en stille fallbacks naar Sonnet. Zie ook [model-selectie.md](model-selectie.md).
 
 ---
 
@@ -282,9 +282,9 @@ Claude Code's Task() subagents starten met de working directory van de host-mach
 ## Zie ook
 
 - [command-flow.md](command-flow.md) — hoe gsd-tools past in de bredere command flow (stap 3)
-- [../02-subsystemen/state-management.md](../02-subsystemen/state-management.md) — `state.cjs`: de STATE.md engine
-- [../02-subsystemen/model-selectie.md](../02-subsystemen/model-selectie.md) — `core.cjs`: MODEL_PROFILES en resolveModelInternal()
-- [../02-subsystemen/config-systeem.md](../02-subsystemen/config-systeem.md) — `config.cjs` en `core.cjs` loadConfig()
-- [../02-subsystemen/at-file-protocol.md](../02-subsystemen/at-file-protocol.md) — `core.cjs` output() en het @file: protocol
-- [../02-subsystemen/git-integratie.md](../02-subsystemen/git-integratie.md) — `commands.cjs` cmdCommit() en isGitIgnored()
-- [../02-subsystemen/phase-numbering.md](../02-subsystemen/phase-numbering.md) — `core.cjs` comparePhaseNum() en normalizePhaseName()
+- [state-management.md](state-management.md) — `state.cjs`: de STATE.md engine
+- [model-selectie.md](model-selectie.md) — `core.cjs`: MODEL_PROFILES en resolveModelInternal()
+- [config-systeem.md](config-systeem.md) — `config.cjs` en `core.cjs` loadConfig()
+- [file-protocol.md](file-protocol.md) — `core.cjs` output() en het @file: protocol
+- [git-integratie.md](git-integratie.md) — `commands.cjs` cmdCommit() en isGitIgnored()
+- [phase-numbering.md](phase-numbering.md) — `core.cjs` comparePhaseNum() en normalizePhaseName()

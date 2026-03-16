@@ -176,4 +176,4 @@ Dit maakt STATE.md robuust tegen typefouten en schrijfstijlvariaties.
 ## Zie ook
 
 - **[config-systeem.md](config-systeem.md)** — `config.commit_docs` bepaalt of STATE.md commits worden aangemaakt. De `writeStateMd()` aanroep zelf schrijft altijd naar disk, maar de commit-wrapper controleert `commit_docs` voordat hij git aanroept.
-- **command-flow.md** (gepland) — hoe state writes plaatsvinden in de context van de volledige execute-phase flow: executor → `state advance-plan` → `state record-metric` → `state record-session` → final commit.
+- **[command-flow.md](command-flow.md)** — hoe state writes plaatsvinden in de context van de volledige execute-phase flow: executor → `state advance-plan` → `state record-metric` → `state record-session` → final commit.

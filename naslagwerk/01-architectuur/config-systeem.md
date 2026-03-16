@@ -171,4 +171,4 @@ Dit zorgt dat GSD beide configuratievormen accepteert zonder foutmeldingen.
 ## Zie ook
 
 - **[state-management.md](state-management.md)** — `config.commit_docs` bepaalt direct het gedrag van `writeStateMd()`: als `commit_docs: false`, worden STATE.md writes niet gecommit naar git.
-- **model-selectie.md** (gepland) — de `model_profile` key en `model_overrides` bepalen welke modellen per agent worden ingezet. De volledige MODEL_PROFILES matrix staat aldaar uitgelegd.
+- **[model-selectie.md](model-selectie.md)** — de `model_profile` key en `model_overrides` bepalen welke modellen per agent worden ingezet. De volledige MODEL_PROFILES matrix staat aldaar uitgelegd.

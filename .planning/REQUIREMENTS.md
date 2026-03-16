@@ -9,11 +9,11 @@
 
 - [ ] **ARCH-01**: Lezer begrijpt de volledige command flow: commando → workflow → agent → tool
 - [ ] **ARCH-02**: gsd-tools.cjs anatomie uitgelegd met relevante code snippets uit de broncode
-- [ ] **ARCH-03**: State management uitgelegd: STATE.md structuur, YAML frontmatter sync, progression engine
-- [ ] **ARCH-04**: Config systeem uitgelegd: config.json, dot-notation set/get, global defaults, migraties
-- [ ] **ARCH-05**: Model selectie matrix: 12 agents × 3 profielen, met override mechanisme
-- [ ] **ARCH-06**: Context rot mechanisme uitgelegd: waarom /clear werkt, hoe frisse context windows de kwaliteit verbeteren
-- [ ] **ARCH-07**: @file: protocol voor grote payloads uitgelegd
+- [x] **ARCH-03**: State management uitgelegd: STATE.md structuur, YAML frontmatter sync, progression engine
+- [x] **ARCH-04**: Config systeem uitgelegd: config.json, dot-notation set/get, global defaults, migraties
+- [x] **ARCH-05**: Model selectie matrix: 12 agents × 3 profielen, met override mechanisme
+- [x] **ARCH-06**: Context rot mechanisme uitgelegd: waarom /clear werkt, hoe frisse context windows de kwaliteit verbeteren
+- [x] **ARCH-07**: @file: protocol voor grote payloads uitgelegd
 - [ ] **ARCH-08**: Phase numbering systeem: integer, letter suffix (12A), decimal (12.1), sorting logica
 - [ ] **ARCH-09**: Git integratie: commit wrapper, gitignore check, branch strategieën (none/phase/milestone)
 - [ ] **ARCH-10**: Hooks systeem gedocumenteerd: event-driven automatisering, beschikbare events, configuratie
@@ -97,11 +97,11 @@
 |-------------|-------|--------|
 | ARCH-01 | Phase 1 | Pending |
 | ARCH-02 | Phase 1 | Pending |
-| ARCH-03 | Phase 1 | Pending |
-| ARCH-04 | Phase 1 | Pending |
-| ARCH-05 | Phase 1 | Pending |
-| ARCH-06 | Phase 1 | Pending |
-| ARCH-07 | Phase 1 | Pending |
+| ARCH-03 | Phase 1 | Complete |
+| ARCH-04 | Phase 1 | Complete |
+| ARCH-05 | Phase 1 | Complete |
+| ARCH-06 | Phase 1 | Complete |
+| ARCH-07 | Phase 1 | Complete |
 | ARCH-08 | Phase 1 | Pending |
 | ARCH-09 | Phase 1 | Pending |
 | ARCH-10 | Phase 1 | Pending |

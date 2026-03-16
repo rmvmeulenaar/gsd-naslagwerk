@@ -1,3 +1,19 @@
+---
+gsd_state_version: 1.0
+milestone: v1.0
+milestone_name: milestone
+status: executing
+stopped_at: Completed 01-02-PLAN.md — state-management.md en config-systeem.md geschreven (ARCH-03, ARCH-04)
+last_updated: "2026-03-16T14:11:41.472Z"
+last_activity: 2026-03-16 — Plan 01-03 complete (ARCH-05, ARCH-06, ARCH-07)
+progress:
+  total_phases: 4
+  completed_phases: 0
+  total_plans: 5
+  completed_plans: 3
+  percent: 30
+---
+
 # Project State
 
 ## Project Reference
@@ -10,11 +26,11 @@ See: .planning/PROJECT.md (updated 2026-03-16)
 ## Current Position
 
 Phase: 1 of 4 (Fundament)
-Plan: 0 of TBD in current phase
-Status: Ready to plan
-Last activity: 2026-03-16 — Roadmap created, 42 requirements mapped to 4 phases
+Plan: 3 of 5 in current phase
+Status: In progress
+Last activity: 2026-03-16 — Plan 01-03 complete (ARCH-05, ARCH-06, ARCH-07)
 
-Progress: [░░░░░░░░░░] 0%
+Progress: [███░░░░░░░] 30%
 
 ## Performance Metrics
 
@@ -34,6 +50,8 @@ Progress: [░░░░░░░░░░] 0%
 - Trend: -
 
 *Updated after each plan completion*
+| Phase 01 P02 | 25 | 2 tasks | 2 files |
+| Phase 01 P01 | 3min | 2 tasks | 2 files |
 
 ## Accumulated Context
 
@@ -44,10 +62,15 @@ Recent decisions affecting current work:
 
 - Roadmap: Coarse granularity → 4 phases (Fundament / Toepassingen & Recepten / Geavanceerde Patronen / Distributie)
 - Sequentieel bouwen: architectuur eerst, distributie pas na alle content klaar
+- MODEL_PROFILES matrix als wiki-tabel weergegeven (niet code block) — naslagwerk-vriendelijk
+- inherit vs opus: concrete reden is organisatie-geblokkeerde opus-versies, niet abstracte "GSD doet dit zo"
+- [Phase 01]: STATE.md frontmatter progress-waarden worden herberekend vanuit disk (PLAN/SUMMARY count), nooit handmatig bijgehouden
+- [Phase 01]: Globale defaults ~/.gsd/defaults.json worden alleen bij aanmaak van nieuw config.json toegepast, niet bij elke loadConfig() aanroep
 
 ### Pending Todos
 
-None yet.
+1. **Fix agent file permissions in GSD skills** (tooling) — achtergrond agents kunnen geen bestanden buiten working directory lezen
+2. **ARCH-10 hooks systeem beperkter dan verwacht in GSD** (tooling) — geen eigen event-driven API, alleen Claude Code SessionStart hook + STATE.md frontmatter
 
 ### Blockers/Concerns
 
@@ -55,6 +78,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-16
-Stopped at: Roadmap en STATE.md aangemaakt. Klaar om Phase 1 te plannen via /gsd:plan-phase 1
+Last session: 2026-03-16T14:11:31.531Z
+Stopped at: Completed 01-02-PLAN.md — state-management.md en config-systeem.md geschreven (ARCH-03, ARCH-04)
 Resume file: None

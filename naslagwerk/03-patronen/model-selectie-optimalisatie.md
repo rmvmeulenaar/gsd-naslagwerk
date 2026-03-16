@@ -131,10 +131,10 @@ Gebruik dit wanneer een enkele fase zware executie vereist maar de planning, ver
 
 ```bash
 # Eenmalige override instellen
-/gsd:config-set model_overrides.gsd-executor opus
+node "./.claude/get-shit-done/bin/gsd-tools.cjs" config set model_overrides.gsd-executor opus
 
 # Override verwijderen na de fase
-/gsd:config-set model_overrides.gsd-executor ""
+node "./.claude/get-shit-done/bin/gsd-tools.cjs" config set model_overrides.gsd-executor ""
 ```
 
 Vergeet niet de override te verwijderen na de fase. Anders draait de executor op opus voor alle volgende fasen.

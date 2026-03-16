@@ -93,7 +93,7 @@ Je kunt voor specifieke agents het profielmodel overschrijven zonder het hele pr
 
 **Via CLI:**
 ```bash
-/gsd:config-set model_overrides.gsd-executor opus
+node "./.claude/get-shit-done/bin/gsd-tools.cjs" config set model_overrides.gsd-executor opus
 ```
 
 **Resultaat in config.json:**

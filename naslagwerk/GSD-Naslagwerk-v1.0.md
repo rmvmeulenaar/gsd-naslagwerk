@@ -12,17 +12,17 @@ Versie 1.0 | 16 maart 2026
 - [gsd-tools.cjs Anatomie](#arch-02-gsd-toolscjs-anatomie)
 - [State Management](#state-management)
 - [Config Systeem](#config-systeem)
-- [Model Selectie](#model-selectie--welk-model-krijgt-welke-agent)
-- [Context Rot](#context-rot--waarom-clear-werkt-zonder-dataverlies)
-- [File Protocol](#file-protocol--grote-payloads-via-file)
+- [Model Selectie](#model-selectie-welk-model-krijgt-welke-agent)
+- [Context Rot](#context-rot-waarom-clear-werkt-zonder-dataverlies)
+- [File Protocol](#file-protocol-grote-payloads-via-file)
 - [Phase Nummering](#phase-nummering)
 - [Git Integratie](#git-integratie)
 - [Hooks Systeem](#hooks-systeem)
 
 ### [Deel 2: Commando-referentie](#deel-2-commando-referentie)
 
-- [Overzicht en Categorieen](#gsd-commandos--overzicht-en-categorieen)
-- [Volledige Referentie](#gsd-commandos--volledige-referentie)
+- [Overzicht en Categorieen](#gsd-commandos-overzicht-en-categorieen)
+- [Volledige Referentie](#gsd-commandos-volledige-referentie)
 
 ### [Deel 3: Geavanceerde Patronen](#deel-3-geavanceerde-patronen)
 
@@ -37,31 +37,26 @@ Versie 1.0 | 16 maart 2026
 
 ### [Deel 4: Software Toepassingen](#deel-4-software-toepassingen)
 
-- [Greenfield Project Walkthrough](#sw-01-greenfield-project-walkthrough)
-- [Recept: Eerste Project Opzetten](#rec-01-eerste-project-opzetten)
-- [Brownfield Walkthrough](#sw-02-brownfield-walkthrough)
-- [Recept: Codebase Overnemen en Uitbreiden](#recept-codebase-overnemen-en-uitbreiden)
-- [Debug Scenario Walkthrough](#sw-03-debug-scenario-walkthrough)
-- [Recept: Vastgelopen Fase Diagnosticeren](#recept-vastgelopen-fase-diagnosticeren)
-- [Quick Tasks Walkthrough](#sw-05-quick-tasks-walkthrough)
-- [TDD Patronen in GSD](#sw-04-tdd-patronen-in-gsd)
+- [Greenfield Project Walkthrough](#greenfield-project-walkthrough)
+- [Brownfield Walkthrough](#brownfield-walkthrough)
+- [Debug Scenario Walkthrough](#debug-scenario-walkthrough)
+- [Quick Tasks Walkthrough](#quick-tasks-walkthrough)
+- [TDD Patronen in GSD](#tdd-patronen-in-gsd)
 
 ### [Deel 5: Niet-Software Toepassingen](#deel-5-niet-software-toepassingen)
 
-- [Het Output-Agnostisch Principe](#nsw-01-het-output-agnostisch-principe)
-- [Boek Schrijven via GSD](#nsw-02-boek-schrijven-via-gsd)
-- [Recept: Boek Schrijven](#recept-boek-schrijven-via-gsd)
-- [Wetenschappelijk Onderzoek via GSD](#nsw-06-wetenschappelijk-onderzoek-via-gsd)
-- [Recept: Wetenschappelijk Paper](#recept-wetenschappelijk-paper-via-gsd)
-- [Contentstrategie via GSD](#nsw-03-contentstrategie-via-gsd)
-- [Businessplan via GSD](#nsw-04-businessplan-via-gsd)
-- [Juridische Documentatie via GSD](#nsw-05-juridische-documentatie-via-gsd)
-- [GSD voor elk creatief of strategisch domein](#nsw-07-gsd-voor-elk-creatief-of-strategisch-domein)
+- [Het Output-Agnostisch Principe](#het-output-agnostisch-principe)
+- [Boek Schrijven via GSD](#boek-schrijven-via-gsd)
+- [Wetenschappelijk Onderzoek via GSD](#wetenschappelijk-onderzoek-via-gsd)
+- [Contentstrategie via GSD](#contentstrategie-via-gsd)
+- [Businessplan via GSD](#businessplan-via-gsd)
+- [Juridische Documentatie via GSD](#juridische-documentatie-via-gsd)
+- [GSD voor elk creatief of strategisch domein](#gsd-voor-elk-creatief-of-strategisch-domein)
 
 ### [Appendix A: Overige Recepten](#appendix-a-overige-recepten)
 
-- [Recept: Mid-Project Scope Change](#recept-mid-project-scope-change)
-- [Recept: Model Profiel Optimaliseren](#recept-model-profiel-optimaliseren)
+- [Recept: Mid-Project Scope Change](#mid-project-scope-change)
+- [Recept: Model Profiel Optimaliseren](#model-profiel-optimaliseren)
 
 ### [Appendix B: PDF Genereren](#appendix-b-pdf-genereren)
 
@@ -1015,7 +1010,7 @@ Je kunt voor specifieke agents het profielmodel overschrijven zonder het hele pr
 
 **Via CLI:**
 ```bash
-/gsd:config-set model_overrides.gsd-executor opus
+node "./.claude/get-shit-done/bin/gsd-tools.cjs" config set model_overrides.gsd-executor opus
 ```
 
 **Resultaat in config.json:**
@@ -3175,10 +3170,10 @@ Gebruik dit wanneer een enkele fase zware executie vereist maar de planning, ver
 
 ```bash
 ## Eenmalige override instellen
-/gsd:config-set model_overrides.gsd-executor opus
+node "./.claude/get-shit-done/bin/gsd-tools.cjs" config set model_overrides.gsd-executor opus
 
 ## Override verwijderen na de fase
-/gsd:config-set model_overrides.gsd-executor ""
+node "./.claude/get-shit-done/bin/gsd-tools.cjs" config set model_overrides.gsd-executor ""
 ```
 
 Vergeet niet de override te verwijderen na de fase. Anders draait de executor op opus voor alle volgende fasen.

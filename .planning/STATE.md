@@ -3,15 +3,15 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 01-04-PLAN.md — phase-numbering.md, git-integratie.md, hooks.md geschreven (ARCH-08, ARCH-09, ARCH-10)
-last_updated: "2026-03-16T10:18:00.000Z"
-last_activity: 2026-03-16 — Plan 01-04 complete (ARCH-08, ARCH-09, ARCH-10)
+stopped_at: Completed 01-05-PLAN.md — overzicht-en-categorieen.md en commando-referentie.md geschreven (CMD-01 t/m CMD-05)
+last_updated: "2026-03-16T14:22:30.227Z"
+last_activity: 2026-03-16 — Plan 01-05 complete (CMD-01, CMD-02, CMD-03, CMD-04, CMD-05)
 progress:
   total_phases: 4
-  completed_phases: 0
+  completed_phases: 1
   total_plans: 5
-  completed_plans: 4
-  percent: 40
+  completed_plans: 5
+  percent: 100
 ---
 
 # Project State
@@ -26,11 +26,11 @@ See: .planning/PROJECT.md (updated 2026-03-16)
 ## Current Position
 
 Phase: 1 of 4 (Fundament)
-Plan: 4 of 5 in current phase
-Status: In progress
-Last activity: 2026-03-16 — Plan 01-04 complete (ARCH-08, ARCH-09, ARCH-10)
+Plan: 5 of 5 in current phase — FASE COMPLEET
+Status: Phase complete
+Last activity: 2026-03-16 — Plan 01-05 complete (CMD-01, CMD-02, CMD-03, CMD-04, CMD-05)
 
-Progress: [████░░░░░░] 40%
+Progress: [██████████] 100%
 
 ## Performance Metrics
 
@@ -70,6 +70,8 @@ Recent decisions affecting current work:
 - [Phase 01]: resolve-model als voorbeeld handler in ARCH-02 — compact, toont twee-traps lookup volledig
 - [Phase 01 P04]: hooks.md documenteert eerlijk dat GSD geen eigen event-driven hooks API heeft — SessionStart hook is een Claude Code platform-feature
 - [Phase 01 P04]: --no-index vlag in isGitIgnored() is kritiek voor correcte gitignore-detectie op getrackte bestanden
+- [Phase 01 P05]: Twee-laags commando-documentatie format gehanteerd: referentiekaart (max 15 regels) + deep dive (init JSON velden)
+- [Phase 01 P05]: 9 categorieen in levenscyclus-volgorde documenteren alle 33 GSD user-facing commando's inclusief 12 init compound commands
 
 ### Pending Todos
 
@@ -83,5 +85,5 @@ Recent decisions affecting current work:
 ## Session Continuity
 
 Last session: 2026-03-16
-Stopped at: Completed 01-04-PLAN.md — phase-numbering.md, git-integratie.md, hooks.md geschreven (ARCH-08, ARCH-09, ARCH-10)
+Stopped at: Completed 01-05-PLAN.md — overzicht-en-categorieen.md en commando-referentie.md geschreven (CMD-01 t/m CMD-05) — Phase 01 volledig afgerond
 Resume file: None

@@ -12,7 +12,7 @@ Het naslagwerk wordt opgebouwd van fundament naar distributie. Eerst de architec
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Fundament** - Architectuur en commando-referentie — het technische skelet van het naslagwerk
+- [x] **Phase 1: Fundament** - Architectuur en commando-referentie — het technische skelet van het naslagwerk (completed 2026-03-16)
 - [ ] **Phase 2: Toepassingen & Recepten** - Software/niet-software walkthroughs en concrete stap-voor-stap recepten
 - [ ] **Phase 3: Geavanceerde Patronen** - Expertkennis over optimalisatie, waves, hooks en recovery
 - [ ] **Phase 4: Distributie** - Wiki-format, boekformat, PDF, Engelse vertaling en changelog
@@ -29,7 +29,7 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Architectuursecties (state management, config, model selectie, git, hooks) zijn verifieerbaar correct tegen de broncode
   4. Lezer begrijpt phase numbering systeem en kan zelf integer/decimal/letter-suffix fasen toepassen
   5. Alle architectuur- en commandobeschrijvingen zijn cross-referenced met werkelijke gsd-tools.cjs code snippets
-**Plans:** 4/5 plans executed
+**Plans:** 5/5 plans complete
 
 Plans:
 - [ ] 01-01-PLAN.md — Command flow en gsd-tools.cjs anatomie (ARCH-01, ARCH-02)
@@ -79,7 +79,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Fundament | 4/5 | In Progress|  |
+| 1. Fundament | 5/5 | Complete   | 2026-03-16 |
 | 2. Toepassingen & Recepten | 0/TBD | Not started | - |
 | 3. Geavanceerde Patronen | 0/TBD | Not started | - |
 | 4. Distributie | 0/TBD | Not started | - |

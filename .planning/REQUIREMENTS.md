@@ -20,11 +20,11 @@
 
 ### Commando Referentie
 
-- [ ] **CMD-01**: Alle 30+ commando's individueel gedocumenteerd met wanneer, waarom, en wat het intern doet
-- [ ] **CMD-02**: Drie varianten per commando uitgelegd: base, -team, -review-teamagents, -review-codexcli
-- [ ] **CMD-03**: Interne werking per commando: wat gsd-tools.cjs init doet, welke context het laadt
-- [ ] **CMD-04**: Decision trees: welk commando in welke situatie, met concrete scenario's
-- [ ] **CMD-05**: Commando categorieën geordend: projectstart, fase-voorbereiding, plannen/uitvoeren, testen/debuggen, roadmap beheer, milestone, sessie management, configuratie
+- [x] **CMD-01**: Alle 30+ commando's individueel gedocumenteerd met wanneer, waarom, en wat het intern doet
+- [x] **CMD-02**: Drie varianten per commando uitgelegd: base, -team, -review-teamagents, -review-codexcli
+- [x] **CMD-03**: Interne werking per commando: wat gsd-tools.cjs init doet, welke context het laadt
+- [x] **CMD-04**: Decision trees: welk commando in welke situatie, met concrete scenario's
+- [x] **CMD-05**: Commando categorieën geordend: projectstart, fase-voorbereiding, plannen/uitvoeren, testen/debuggen, roadmap beheer, milestone, sessie management, configuratie
 
 ### Geavanceerde Patronen
 
@@ -105,11 +105,11 @@
 | ARCH-08 | Phase 1 | Complete |
 | ARCH-09 | Phase 1 | Complete |
 | ARCH-10 | Phase 1 | Complete |
-| CMD-01 | Phase 1 | Pending |
-| CMD-02 | Phase 1 | Pending |
-| CMD-03 | Phase 1 | Pending |
-| CMD-04 | Phase 1 | Pending |
-| CMD-05 | Phase 1 | Pending |
+| CMD-01 | Phase 1 | Complete |
+| CMD-02 | Phase 1 | Complete |
+| CMD-03 | Phase 1 | Complete |
+| CMD-04 | Phase 1 | Complete |
+| CMD-05 | Phase 1 | Complete |
 | PAT-01 | Phase 3 | Pending |
 | PAT-02 | Phase 3 | Pending |
 | PAT-03 | Phase 3 | Pending |

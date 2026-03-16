@@ -15,7 +15,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 1: Fundament** - Architectuur en commando-referentie — het technische skelet van het naslagwerk (completed 2026-03-16)
 - [x] **Phase 2: Toepassingen & Recepten** - Software/niet-software walkthroughs en concrete stap-voor-stap recepten (completed 2026-03-16)
 - [x] **Phase 3: Geavanceerde Patronen** - Expertkennis over optimalisatie, waves, hooks en recovery (completed 2026-03-16)
-- [ ] **Phase 4: Distributie** - Wiki-format, boekformat, PDF, Engelse vertaling en changelog
+- [x] **Phase 4: Distributie** - Wiki-format, boekformat, PDF, Engelse vertaling en changelog (completed 2026-03-16, DIST-04 deferred to v2)
 
 ## Phase Details
 
@@ -84,12 +84,12 @@ Plans:
   3. PDF-versie van het boek is gegenereerd en renderbaar
   4. Engelse vertaling dekt 100% van de Nederlandse content — geen secties overgeslagen
   5. Changelog sectie bevat versienummer, datum van verificatie en aanduiding van toekomstige richting
-**Plans:** 3 plans
+**Plans:** 2/3 plans complete (04-03 deferred)
 
 Plans:
-- [ ] 04-01-PLAN.md — Wiki-index en cross-link validatie (DIST-01)
-- [ ] 04-02-PLAN.md — Nederlands boekformat assemblage + PDF-instructies + changelog (DIST-02, DIST-03, DIST-05)
-- [ ] 04-03-PLAN.md — Engelse vertaling van het boekformat (DIST-04)
+- [x] 04-01-PLAN.md — Wiki-index en cross-link validatie (DIST-01)
+- [x] 04-02-PLAN.md — Nederlands boekformat assemblage + PDF-instructies + changelog (DIST-02, DIST-03, DIST-05)
+- [ ] 04-03-PLAN.md — Engelse vertaling van het boekformat (DIST-04) — **deferred naar v2**
 
 ## Progress
 
@@ -101,4 +101,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 | 1. Fundament | 5/5 | Complete    | 2026-03-16 |
 | 2. Toepassingen & Recepten | 6/6 | Complete   | 2026-03-16 |
 | 3. Geavanceerde Patronen | 4/4 | Complete | 2026-03-16 |
-| 4. Distributie | 0/3 | Not started | - |
+| 4. Distributie | 2/3 | Complete (DIST-04 deferred) | 2026-03-16 |

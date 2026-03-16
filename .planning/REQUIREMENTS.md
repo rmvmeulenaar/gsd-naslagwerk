@@ -28,14 +28,14 @@
 
 ### Geavanceerde Patronen
 
-- [ ] **PAT-01**: Model selectie optimalisatie: wanneer opus vs sonnet vs haiku per fase en taaktype
-- [ ] **PAT-02**: Waves systeem: parallel vs sequentieel, plan indexing, wanneer wat
-- [ ] **PAT-03**: CLAUDE.md en REVIEW.md als stuurinstrument voor GSD-gedrag
-- [ ] **PAT-04**: MCP server combinaties met GSD workflows
-- [ ] **PAT-05**: Vastgelopen fase recovery: escalatie, alternatieve aanpak, fallback patronen
-- [ ] **PAT-06**: Token management: model profiles, haiku voor mechanische taken, cost optimalisatie
-- [ ] **PAT-07**: Auto-advance chains (--auto mode) uitgelegd met workflow
-- [ ] **PAT-08**: Hooks systeem patronen: automatische acties bij events, praktische voorbeelden
+- [x] **PAT-01**: Model selectie optimalisatie: wanneer opus vs sonnet vs haiku per fase en taaktype
+- [x] **PAT-02**: Waves systeem: parallel vs sequentieel, plan indexing, wanneer wat
+- [x] **PAT-03**: CLAUDE.md en REVIEW.md als stuurinstrument voor GSD-gedrag
+- [x] **PAT-04**: MCP server combinaties met GSD workflows
+- [x] **PAT-05**: Vastgelopen fase recovery: escalatie, alternatieve aanpak, fallback patronen
+- [x] **PAT-06**: Token management: model profiles, haiku voor mechanische taken, cost optimalisatie
+- [x] **PAT-07**: Auto-advance chains (--auto mode) uitgelegd met workflow
+- [x] **PAT-08**: Hooks systeem patronen: automatische acties bij events, praktische voorbeelden
 
 ### Software Toepassingen
 
@@ -52,26 +52,26 @@
 - [x] **NSW-03**: Contentstrategie: redactionele kalender, tone of voice, distributie via GSD fasen
 - [x] **NSW-04**: Businessplan/investeerdersdeck: structuur, data-onderbouwing, iteratie via GSD
 - [x] **NSW-05**: Juridische documentatie/rapportages: structuur, nauwkeurigheid, bronverificatie
-- [ ] **NSW-06**: Wetenschappelijk onderzoek: hypothese → experiment → data → analyse → paper, met drie harde gates (data-integriteit, referentie-verificatie, conclusie-validatie)
+- [x] **NSW-06**: Wetenschappelijk onderzoek: hypothese → experiment → data → analyse → paper, met drie harde gates (data-integriteit, referentie-verificatie, conclusie-validatie)
 - [x] **NSW-07**: Creatieve/strategische output: elk domein waar structuur en kwaliteitscontrole telt
 
 ### Recepten
 
 - [x] **REC-01**: Recept: Eerste project opzetten (stap-voor-stap)
 - [x] **REC-02**: Recept: Vastgelopen fase diagnosticeren en fixen
-- [ ] **REC-03**: Recept: Mid-project scope change afhandelen
+- [x] **REC-03**: Recept: Mid-project scope change afhandelen
 - [x] **REC-04**: Recept: Boek schrijven via GSD (volledig uitgewerkt)
-- [ ] **REC-05**: Recept: Wetenschappelijk paper via GSD (met verificatie gates)
+- [x] **REC-05**: Recept: Wetenschappelijk paper via GSD (met verificatie gates)
 - [x] **REC-06**: Recept: Bestaande codebase overnemen en uitbreiden
-- [ ] **REC-07**: Recept: Model profiel optimaliseren voor jouw project
+- [x] **REC-07**: Recept: Model profiel optimaliseren voor jouw project
 
 ### Distributie
 
-- [ ] **DIST-01**: Wiki-format: losse .md bestanden met cross-links en index
-- [ ] **DIST-02**: Doorlopend boek format: lineair leesbaar document
-- [ ] **DIST-03**: PDF versie van het doorlopende boek
-- [ ] **DIST-04**: Engelse vertaling van het complete naslagwerk
-- [ ] **DIST-05**: Changelog sectie: versie-tracking, wat recent veranderd is
+- [x] **DIST-01**: Wiki-format: losse .md bestanden met cross-links en index
+- [x] **DIST-02**: Doorlopend boek format: lineair leesbaar document
+- [x] **DIST-03**: PDF versie van het doorlopende boek (instructies opgenomen, geen tooling)
+- [ ] **DIST-04**: Engelse vertaling van het complete naslagwerk — **deferred naar v2**
+- [x] **DIST-05**: Changelog sectie: versie-tracking, wat recent veranderd is
 
 ## v2 Requirements
 
@@ -80,6 +80,7 @@
 - **V2-02**: Community bijdrage richtlijnen
 - **V2-03**: GSD plugin/skill development handleiding
 - **V2-04**: Performance benchmarks (tokens/kosten per workflow)
+- **V2-05**: Engelse vertaling van het complete naslagwerk (oorspronkelijk DIST-04)
 
 ## Out of Scope
 
@@ -110,14 +111,14 @@
 | CMD-03 | Phase 1 | Complete |
 | CMD-04 | Phase 1 | Complete |
 | CMD-05 | Phase 1 | Complete |
-| PAT-01 | Phase 3 | Pending |
-| PAT-02 | Phase 3 | Pending |
-| PAT-03 | Phase 3 | Pending |
-| PAT-04 | Phase 3 | Pending |
-| PAT-05 | Phase 3 | Pending |
-| PAT-06 | Phase 3 | Pending |
-| PAT-07 | Phase 3 | Pending |
-| PAT-08 | Phase 3 | Pending |
+| PAT-01 | Phase 3 | Complete (03-01) |
+| PAT-02 | Phase 3 | Complete (03-02) |
+| PAT-03 | Phase 3 | Complete (03-03) |
+| PAT-04 | Phase 3 | Complete (03-04) |
+| PAT-05 | Phase 3 | Complete (03-03) |
+| PAT-06 | Phase 3 | Complete (03-01) |
+| PAT-07 | Phase 3 | Complete (03-02) |
+| PAT-08 | Phase 3 | Complete (03-04) |
 | SW-01 | Phase 2 | Complete (02-01) |
 | SW-02 | Phase 2 | Complete (02-03) |
 | SW-03 | Phase 2 | Complete |
@@ -128,20 +129,20 @@
 | NSW-03 | Phase 2 | Complete |
 | NSW-04 | Phase 2 | Complete |
 | NSW-05 | Phase 2 | Complete |
-| NSW-06 | Phase 2 | Pending |
+| NSW-06 | Phase 2 | Complete (02-06) |
 | NSW-07 | Phase 2 | Complete |
 | REC-01 | Phase 2 | Complete (02-01) |
 | REC-02 | Phase 2 | Complete |
-| REC-03 | Phase 2 | Pending |
+| REC-03 | Phase 2 | Complete (02-06) |
 | REC-04 | Phase 2 | Complete (02-02) |
-| REC-05 | Phase 2 | Pending |
+| REC-05 | Phase 2 | Complete (02-06) |
 | REC-06 | Phase 2 | Complete (02-03) |
-| REC-07 | Phase 2 | Pending |
-| DIST-01 | Phase 4 | Pending |
-| DIST-02 | Phase 4 | Pending |
-| DIST-03 | Phase 4 | Pending |
-| DIST-04 | Phase 4 | Pending |
-| DIST-05 | Phase 4 | Pending |
+| REC-07 | Phase 2 | Complete (02-06) |
+| DIST-01 | Phase 4 | Complete (04-01) |
+| DIST-02 | Phase 4 | Complete (04-02) |
+| DIST-03 | Phase 4 | Complete (04-02) |
+| DIST-04 | Phase 4 | Deferred to v2 |
+| DIST-05 | Phase 4 | Complete (04-02) |
 
 **Coverage:**
 - v1 requirements: 42 total

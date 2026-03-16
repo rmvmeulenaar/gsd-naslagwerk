@@ -14,7 +14,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Fundament** - Architectuur en commando-referentie — het technische skelet van het naslagwerk (completed 2026-03-16)
 - [x] **Phase 2: Toepassingen & Recepten** - Software/niet-software walkthroughs en concrete stap-voor-stap recepten (completed 2026-03-16)
-- [ ] **Phase 3: Geavanceerde Patronen** - Expertkennis over optimalisatie, waves, hooks en recovery
+- [x] **Phase 3: Geavanceerde Patronen** - Expertkennis over optimalisatie, waves, hooks en recovery (completed 2026-03-16)
 - [ ] **Phase 4: Distributie** - Wiki-format, boekformat, PDF, Engelse vertaling en changelog
 
 ## Phase Details
@@ -66,13 +66,13 @@ Plans:
   2. Waves sectie legt parallel vs sequentieel uit met wanneer-keuze criteria en plan indexing voorbeelden
   3. Vastgelopen fase recovery bevat een bruikbaar beslisboom-diagram of stappenplan
   4. Token management sectie bevat kwantificeerbare richtlijnen (niet alleen "gebruik haiku voor bulk")
-**Plans:** 4 plans
+**Plans:** 4/4 plans complete
 
 Plans:
-- [ ] 03-01-PLAN.md — Model selectie optimalisatie + token management (PAT-01, PAT-06)
-- [ ] 03-02-PLAN.md — Waves systeem + auto-advance chains (PAT-02, PAT-07)
-- [ ] 03-03-PLAN.md — Vastgelopen fase recovery + CLAUDE.md als stuurinstrument (PAT-05, PAT-03)
-- [ ] 03-04-PLAN.md — MCP integratie + hooks patronen (PAT-04, PAT-08)
+- [x] 03-01-PLAN.md — Model selectie optimalisatie + token management (PAT-01, PAT-06)
+- [x] 03-02-PLAN.md — Waves systeem + auto-advance chains (PAT-02, PAT-07)
+- [x] 03-03-PLAN.md — Vastgelopen fase recovery + CLAUDE.md als stuurinstrument (PAT-05, PAT-03)
+- [x] 03-04-PLAN.md — MCP integratie + hooks patronen (PAT-04, PAT-08)
 
 ### Phase 4: Distributie
 **Goal**: Het complete naslagwerk is beschikbaar in wiki-format, doorlopend boekformat, PDF, Engelse vertaling en met changelog
@@ -80,20 +80,25 @@ Plans:
 **Requirements**: DIST-01, DIST-02, DIST-03, DIST-04, DIST-05
 **Success Criteria** (what must be TRUE):
   1. Wiki-format bestaat uit losse .md bestanden met werkende cross-links en een navigeerbare index
-  2. Doorlopend boekformat is lineair leesbaar als één document zonder wiki-specifieke fragmentatie
+  2. Doorlopend boekformat is lineair leesbaar als een document zonder wiki-specifieke fragmentatie
   3. PDF-versie van het boek is gegenereerd en renderbaar
   4. Engelse vertaling dekt 100% van de Nederlandse content — geen secties overgeslagen
   5. Changelog sectie bevat versienummer, datum van verificatie en aanduiding van toekomstige richting
-**Plans**: TBD
+**Plans:** 3 plans
+
+Plans:
+- [ ] 04-01-PLAN.md — Wiki-index en cross-link validatie (DIST-01)
+- [ ] 04-02-PLAN.md — Nederlands boekformat assemblage + PDF-instructies + changelog (DIST-02, DIST-03, DIST-05)
+- [ ] 04-03-PLAN.md — Engelse vertaling van het boekformat (DIST-04)
 
 ## Progress
 
 **Execution Order:**
-Phases execute in numeric order: 1 → 2 → 3 → 4
+Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Fundament | 5/5 | Complete    | 2026-03-16 |
 | 2. Toepassingen & Recepten | 6/6 | Complete   | 2026-03-16 |
-| 3. Geavanceerde Patronen | 0/4 | Planned | - |
-| 4. Distributie | 0/TBD | Not started | - |
+| 3. Geavanceerde Patronen | 4/4 | Complete | 2026-03-16 |
+| 4. Distributie | 0/3 | Not started | - |

@@ -2,16 +2,16 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: completed
-stopped_at: Completed 01-05-PLAN.md — overzicht-en-categorieen.md en commando-referentie.md geschreven (CMD-01 t/m CMD-05) — Phase 01 volledig afgerond
-last_updated: "2026-03-16T14:29:56.261Z"
-last_activity: 2026-03-16 — Plan 01-05 complete (CMD-01, CMD-02, CMD-03, CMD-04, CMD-05)
+status: in_progress
+stopped_at: Completed 02-02-PLAN.md — NSW-01 output-agnostisch-principe, NSW-02 boek-walkthrough, REC-04 boek-recept geschreven
+last_updated: "2026-03-16T15:06:00Z"
+last_activity: 2026-03-16 — Plan 02-02 complete (NSW-01, NSW-02, REC-04)
 progress:
   total_phases: 4
   completed_phases: 1
-  total_plans: 5
-  completed_plans: 5
-  percent: 100
+  total_plans: 6
+  completed_plans: 2
+  percent: 25
 ---
 
 # Project State
@@ -21,16 +21,16 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-16)
 
 **Core value:** Technisch correcte, broncode-geverifieerde documentatie die elke GSD-gebruiker in staat stelt het framework volledig te benutten.
-**Current focus:** Phase 1 — Fundament
+**Current focus:** Phase 2 — Toepassingen & Recepten
 
 ## Current Position
 
-Phase: 1 of 4 (Fundament)
-Plan: 5 of 5 in current phase — FASE COMPLEET
-Status: Phase complete
-Last activity: 2026-03-16 — Plan 01-05 complete (CMD-01, CMD-02, CMD-03, CMD-04, CMD-05)
+Phase: 2 of 4 (Toepassingen & Recepten)
+Plan: 2 of 6 complete in current phase
+Status: In progress
+Last activity: 2026-03-16 — Plan 02-02 complete (NSW-01, NSW-02, REC-04)
 
-Progress: [██████████] 100%
+Progress: [██░░░░░░░░] 25%
 
 ## Performance Metrics
 
@@ -52,6 +52,8 @@ Progress: [██████████] 100%
 *Updated after each plan completion*
 | Phase 01 P02 | 25 | 2 tasks | 2 files |
 | Phase 01 P01 | 3min | 2 tasks | 2 files |
+| Phase 02 P01 | - | 3 tasks | 2 files |
+| Phase 02 P02 | 3min | 3 tasks | 3 files |
 
 ## Accumulated Context
 
@@ -72,6 +74,12 @@ Recent decisions affecting current work:
 - [Phase 01 P04]: --no-index vlag in isGitIgnored() is kritiek voor correcte gitignore-detectie op getrackte bestanden
 - [Phase 01 P05]: Twee-laags commando-documentatie format gehanteerd: referentiekaart (max 15 regels) + deep dive (init JSON velden)
 - [Phase 01 P05]: 9 categorieen in levenscyclus-volgorde documenteren alle 33 GSD user-facing commando's inclusief 12 init compound commands
+- [Phase 02 P01]: Verwachte-output blokken gebruiken exacte GSD-banners met [Placeholder] voor variabele content
+- [Phase 02 P01]: STATE.md snapshots op twee momenten per walkthrough — na initialisatie en na afsluiting
+- [Phase 02 P01]: Recept bewust beknopt (175 woorden) — uitleg hoort in walkthrough, niet recept
+- [Phase 02 P02]: NSW-01 bevat volledige mapping tabel (4 domeinen) — alle NSW-walkthroughs verwijzen hiernaar; geen duplicatie per scenario
+- [Phase 02 P02]: NSW-02 gebruikt concreet boekscenario (metabole gezondheid) — abstracte placeholder vermeden
+- [Phase 02 P02]: REC-04 puur procedureel gehouden (167 woorden) — mapping geheugensteun als 3-regel tabel ipv volledige tabel
 
 ### Pending Todos
 
@@ -85,5 +93,5 @@ Recent decisions affecting current work:
 ## Session Continuity
 
 Last session: 2026-03-16
-Stopped at: Completed 01-05-PLAN.md — overzicht-en-categorieen.md en commando-referentie.md geschreven (CMD-01 t/m CMD-05) — Phase 01 volledig afgerond
+Stopped at: Completed 02-02-PLAN.md — NSW-01 output-agnostisch-principe, NSW-02 boek-walkthrough, REC-04 boek-recept geschreven
 Resume file: None

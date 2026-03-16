@@ -50,8 +50,8 @@ Plans:
 **Plans:** 6 plans
 
 Plans:
-- [ ] 02-01-PLAN.md — Greenfield walkthrough + eerste-project recept (SW-01, REC-01)
-- [ ] 02-02-PLAN.md — Output-agnostisch principe + boek walkthrough + boek recept (NSW-01, NSW-02, REC-04)
+- [x] 02-01-PLAN.md — Greenfield walkthrough + eerste-project recept (SW-01, REC-01)
+- [x] 02-02-PLAN.md — Output-agnostisch principe + boek walkthrough + boek recept (NSW-01, NSW-02, REC-04)
 - [ ] 02-03-PLAN.md — Brownfield walkthrough + quick tasks + codebase-overnemen recept (SW-02, SW-05, REC-06)
 - [ ] 02-04-PLAN.md — Debug scenario + TDD patronen + vastgelopen-fase recept (SW-03, SW-04, REC-02)
 - [ ] 02-05-PLAN.md — Contentstrategie, businessplan, juridisch, creatief-strategisch (NSW-03, NSW-04, NSW-05, NSW-07)
@@ -88,6 +88,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Fundament | 5/5 | Complete    | 2026-03-16 |
-| 2. Toepassingen & Recepten | 0/6 | Not started | - |
+| 2. Toepassingen & Recepten | 1/6 | In progress | - |
 | 3. Geavanceerde Patronen | 0/TBD | Not started | - |
 | 4. Distributie | 0/TBD | Not started | - |

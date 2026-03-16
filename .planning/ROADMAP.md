@@ -32,11 +32,11 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans:** 5/5 plans complete
 
 Plans:
-- [ ] 01-01-PLAN.md — Command flow en gsd-tools.cjs anatomie (ARCH-01, ARCH-02)
-- [ ] 01-02-PLAN.md — State management en config systeem (ARCH-03, ARCH-04)
+- [x] 01-01-PLAN.md — Command flow en gsd-tools.cjs anatomie (ARCH-01, ARCH-02)
+- [x] 01-02-PLAN.md — State management en config systeem (ARCH-03, ARCH-04)
 - [x] 01-03-PLAN.md — Model selectie, context rot en @file: protocol (ARCH-05, ARCH-06, ARCH-07)
 - [x] 01-04-PLAN.md — Phase numbering, git integratie en hooks (ARCH-08, ARCH-09, ARCH-10)
-- [ ] 01-05-PLAN.md — Volledige commando-referentie met categorieen en decision trees (CMD-01..05)
+- [x] 01-05-PLAN.md — Volledige commando-referentie met categorieen en decision trees (CMD-01..05)
 
 ### Phase 2: Toepassingen & Recepten
 **Goal**: Lezers kunnen GSD toepassen op concrete scenario's — zowel software als alles daarbuiten — via uitgewerkte walkthroughs en recepten
@@ -47,7 +47,15 @@ Plans:
   2. Niet-software sectie bevat minimaal drie volledig uitgewerkte scenario's (boek, wetenschappelijk paper, contentstrategie) die GSD's output-agnostische karakter aantonen
   3. Elk recept is uitvoerbaar als losstaande instructie — geen afhankelijkheid van eerder gelezen secties vereist
   4. NSW-06 wetenschappelijk onderzoek bevat de drie harde gates (data-integriteit, referentie-verificatie, conclusie-validatie) als expliciete checkpoints
-**Plans**: TBD
+**Plans:** 6 plans
+
+Plans:
+- [ ] 02-01-PLAN.md — Greenfield walkthrough + eerste-project recept (SW-01, REC-01)
+- [ ] 02-02-PLAN.md — Output-agnostisch principe + boek walkthrough + boek recept (NSW-01, NSW-02, REC-04)
+- [ ] 02-03-PLAN.md — Brownfield walkthrough + quick tasks + codebase-overnemen recept (SW-02, SW-05, REC-06)
+- [ ] 02-04-PLAN.md — Debug scenario + TDD patronen + vastgelopen-fase recept (SW-03, SW-04, REC-02)
+- [ ] 02-05-PLAN.md — Contentstrategie, businessplan, juridisch, creatief-strategisch (NSW-03, NSW-04, NSW-05, NSW-07)
+- [ ] 02-06-PLAN.md — Wetenschappelijk onderzoek + gates + resterende recepten (NSW-06, REC-03, REC-05, REC-07)
 
 ### Phase 3: Geavanceerde Patronen
 **Goal**: Gevorderde gebruikers beheersen optimalisatie, waves, auto-advance, token management, MCP-integratie en recovery patronen
@@ -80,6 +88,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Fundament | 5/5 | Complete    | 2026-03-16 |
-| 2. Toepassingen & Recepten | 0/TBD | Not started | - |
+| 2. Toepassingen & Recepten | 0/6 | Not started | - |
 | 3. Geavanceerde Patronen | 0/TBD | Not started | - |
 | 4. Distributie | 0/TBD | Not started | - |

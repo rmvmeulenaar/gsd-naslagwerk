@@ -3,15 +3,15 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: in_progress
-stopped_at: Completed 02-02-PLAN.md — NSW-01 output-agnostisch-principe, NSW-02 boek-walkthrough, REC-04 boek-recept geschreven
-last_updated: "2026-03-16T15:06:00Z"
-last_activity: 2026-03-16 — Plan 02-02 complete (NSW-01, NSW-02, REC-04)
+stopped_at: Completed 02-04-PLAN.md — debug-scenario (SW-03), TDD-patronen (SW-04), vastgelopen-fase recept (REC-02) geschreven
+last_updated: "2026-03-16T15:11:00Z"
+last_activity: 2026-03-16 — Plan 02-04 complete (SW-03, SW-04, REC-02)
 progress:
   total_phases: 4
   completed_phases: 1
   total_plans: 6
-  completed_plans: 2
-  percent: 25
+  completed_plans: 4
+  percent: 40
 ---
 
 # Project State
@@ -26,11 +26,11 @@ See: .planning/PROJECT.md (updated 2026-03-16)
 ## Current Position
 
 Phase: 2 of 4 (Toepassingen & Recepten)
-Plan: 2 of 6 complete in current phase
+Plan: 4 of 6 complete in current phase
 Status: In progress
-Last activity: 2026-03-16 — Plan 02-02 complete (NSW-01, NSW-02, REC-04)
+Last activity: 2026-03-16 — Plan 02-04 complete (SW-03, SW-04, REC-02)
 
-Progress: [██░░░░░░░░] 25%
+Progress: [████░░░░░░] 40%
 
 ## Performance Metrics
 
@@ -54,6 +54,8 @@ Progress: [██░░░░░░░░] 25%
 | Phase 01 P01 | 3min | 2 tasks | 2 files |
 | Phase 02 P01 | - | 3 tasks | 2 files |
 | Phase 02 P02 | 3min | 3 tasks | 3 files |
+| Phase 02 P03 | 3min | 3 tasks | 3 files |
+| Phase 02 P04 | 4min | 3 tasks | 3 files |
 
 ## Accumulated Context
 
@@ -80,6 +82,12 @@ Recent decisions affecting current work:
 - [Phase 02 P02]: NSW-01 bevat volledige mapping tabel (4 domeinen) — alle NSW-walkthroughs verwijzen hiernaar; geen duplicatie per scenario
 - [Phase 02 P02]: NSW-02 gebruikt concreet boekscenario (metabole gezondheid) — abstracte placeholder vermeden
 - [Phase 02 P02]: REC-04 puur procedureel gehouden (167 woorden) — mapping geheugensteun als 3-regel tabel ipv volledige tabel
+- [Phase 02 P03]: brownfield-walkthrough verwijst naar greenfield voor lifecycle-flow — geen duplicatie
+- [Phase 02 P03]: quick-tasks alle vier varianten gedocumenteerd met exacte banners uit quick.md broncode
+- [Phase 02 P03]: codebase-overnemen recept puur procedureel (10 stappen) — uitleg in walkthrough, niet in recept
+- [Phase 02 P04]: validate-phase is Nyquist-compliance audit na executie, niet pre-executie test-validatie
+- [Phase 02 P04]: /gsd:debug als alternatief voor /gsd:diagnose-issues — beide bestaan met verschillende use cases
+- [Phase 02 P04]: Escalatiedrempel van 3 pogingen consistent met CLAUDE.md faal-escalatie regel
 
 ### Pending Todos
 
@@ -93,5 +101,5 @@ Recent decisions affecting current work:
 ## Session Continuity
 
 Last session: 2026-03-16
-Stopped at: Completed 02-02-PLAN.md — NSW-01 output-agnostisch-principe, NSW-02 boek-walkthrough, REC-04 boek-recept geschreven
+Stopped at: Completed 02-04-PLAN.md — debug-scenario (SW-03), TDD-patronen (SW-04), vastgelopen-fase recept (REC-02) geschreven
 Resume file: None

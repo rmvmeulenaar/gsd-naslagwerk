@@ -7,8 +7,8 @@
 
 ### Architectuur
 
-- [ ] **ARCH-01**: Lezer begrijpt de volledige command flow: commando → workflow → agent → tool
-- [ ] **ARCH-02**: gsd-tools.cjs anatomie uitgelegd met relevante code snippets uit de broncode
+- [x] **ARCH-01**: Lezer begrijpt de volledige command flow: commando → workflow → agent → tool
+- [x] **ARCH-02**: gsd-tools.cjs anatomie uitgelegd met relevante code snippets uit de broncode
 - [x] **ARCH-03**: State management uitgelegd: STATE.md structuur, YAML frontmatter sync, progression engine
 - [x] **ARCH-04**: Config systeem uitgelegd: config.json, dot-notation set/get, global defaults, migraties
 - [x] **ARCH-05**: Model selectie matrix: 12 agents × 3 profielen, met override mechanisme
@@ -95,8 +95,8 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| ARCH-01 | Phase 1 | Pending |
-| ARCH-02 | Phase 1 | Pending |
+| ARCH-01 | Phase 1 | Complete |
+| ARCH-02 | Phase 1 | Complete |
 | ARCH-03 | Phase 1 | Complete |
 | ARCH-04 | Phase 1 | Complete |
 | ARCH-05 | Phase 1 | Complete |

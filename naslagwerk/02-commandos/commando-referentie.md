@@ -7,6 +7,18 @@
 > Zie [../01-architectuur/command-flow.md](../01-architectuur/command-flow.md) voor de overkoepelende
 > zeven-stappen flow van commando-invoer tot output.
 
+### Commando-varianten
+
+Elk kerncommando heeft drie varianten die een review-laag toevoegen:
+
+| Suffix | Wat het doet | Intern |
+|--------|-------------|--------|
+| `-team` | Spawnt een Agent Team (TeamCreate) dat meerdere specialisten parallel laat samenwerken via SendMessage. Resultaat: geconsolideerde REVIEW.md na 3-laags aggregatie. | Teammates discussiëren onderling, schrijven findings-bestanden, verifier filtert false positives, aggregator produceert verdict (PASS/ISSUES/BLOCKED). |
+| `-review-teamagents` | Spawnt onafhankelijke review-agents (Task tool) die elk apart het werk beoordelen zonder onderlinge communicatie. | Isolatie is bewust — voorkomt groupthink. Divergente bevindingen worden pas in de aggregatiestap zichtbaar. |
+| `-review-codexcli` | Stuurt het werk naar Codex CLI (OpenAI) als onafhankelijke verificatielaag buiten het Anthropic-ecosysteem. | Draait `codex exec` in read-only sandbox met de wijzigingen als context. Cross-model verificatie. |
+
+De basisversie (zonder suffix) voert het commando uit zonder review-laag.
+
 ---
 
 ## Categorie 1: Projectstart

@@ -12,7 +12,7 @@
 | `balanced` | Standaard: opus voor planning, sonnet voor executie en research | Gemiddeld |
 | `budget` | Maximale snelheid: sonnet voor alles, haiku voor research | Laagst |
 
-**Model-keuzes per profiel (uit broncode):**
+**Model-keuzes per profiel (5 meest gebruikte agents — volledige 12×3 matrix in [model-selectie-optimalisatie](../03-patronen/model-selectie-optimalisatie.md)):**
 
 | Agent | quality | balanced | budget |
 |-------|---------|----------|--------|
